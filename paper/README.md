@@ -11,8 +11,6 @@ Evaluación comparativa utilizando NASA C-MAPSS.
 
 ## Contenido
 
-El documento presenta:
-
 - Introducción y estado del arte.
 - Caracterización y análisis exploratorio de datos.
 - Preparación de los datos.
@@ -25,7 +23,9 @@ El documento presenta:
 
 ## Documento
 
-[Consultar paper académico en PDF](Aero_Intelligence_Paper.pdf)
+[Consultar paper académico en PDF](Ev%20Final%20ML%20II%20Ester%20Sepuelveda-Gary%20Huerta.pdf)
+
+**Extensión:** 11 páginas.
 
 El estudio tiene un alcance académico y experimental,
 basado en datos simulados NASA C-MAPSS.

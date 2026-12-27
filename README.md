@@ -366,8 +366,8 @@ condiciones de licencia.
 Durante el desarrollo del proyecto se utilizaron herramientas
 de inteligencia artificial generativa como apoyo al aprendizaje,
 la revisión metodológica, la programación, la depuración de
-código, la búsqueda bibliográfica, el diseño de visualizaciones
-y la preparación de la documentación académica.
+código, la búsqueda bibliográfica y la preparación de la 
+documentación académica.
 
 Los resultados cuantitativos fueron obtenidos mediante
 los procedimientos computacionales implementados en Python.

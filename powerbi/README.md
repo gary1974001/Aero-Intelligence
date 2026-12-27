@@ -1,30 +1,21 @@
-# AERO INTELLIGENCE — Power BI
-
-## Plataforma de visualización interactiva
+# Aero Intelligence — Power BI
 
 Informe interactivo de apoyo al análisis y comunicación
-de los resultados experimentales del proyecto Aero Intelligence.
+de los resultados experimentales del proyecto de
+Machine Learning II.
 
-**Autores:** Ester Sepúlveda y Gary Huerta  
-**Programa:** Magíster en Data Science  
-**Asignatura:** Machine Learning II  
-**Año:** 2026  
-**Versión:** 1.0  
+## Archivos disponibles
 
----
+| Archivo | Descripción |
+|---|---|
+| [Aero_Intelligence.pbix](./Aero_Intelligence.pbix) | Informe interactivo de Power BI |
+| [Aero_Intelligence.pdf](./Aero_Intelligence.pdf) | Versión estática del informe y presentación académica |
 
-## 1. Objetivo
+La versión interactiva requiere Microsoft Power BI Desktop.
+La versión PDF permite consultar la presentación sin instalar
+software adicional.
 
-Proporcionar una plataforma de visualización interactiva
-que facilite la interpretación de los resultados obtenidos
-mediante los modelos de aprendizaje automático supervisado
-desarrollados en Python.
-
----
-
-## 2. Contenido del informe
-
-El informe está compuesto por nueve páginas:
+## Contenido del informe
 
 1. Portada.
 2. Resumen ejecutivo.
@@ -36,164 +27,60 @@ El informe está compuesto por nueve páginas:
 8. Explorador 3D.
 9. Conclusiones.
 
----
-
-## 3. Funcionalidades
+## Funcionalidades
 
 - Navegación interactiva entre páginas.
 - Segmentación por subconjunto, motor y sensor.
 - Comparación de modelos predictivos.
-- Visualización de métricas de desempeño.
 - Análisis de errores y sobreestimaciones.
 - Visualización tridimensional del motor.
+- Selección y aislamiento de componentes.
+- Vistas ensamblada, seccionada y explosionada.
 - Fichas técnicas interactivas de sensores.
 - Interpretación de la importancia de predictores.
-- Comunicación interactiva de los resultados experimentales.
+- Información contextual mediante tooltips personalizados.
 
----
+Estas funcionalidades están disponibles en la versión PBIX.
+El archivo PDF corresponde a una representación estática.
 
-## 4. Arquitectura tecnológica
+## Créditos del modelo tridimensional
 
-### Motor científico y predictivo
+- **Modelo original:** Detailed Jet Engine FBX File.
+- **Autor:** syedabdulmoiz34.
+- **Plataforma:** Sketchfab.
+- **Licencia:** Creative Commons Attribution (CC BY).
+- **Texturas, adaptación visual e integración:** Aero Intelligence.
 
-Desarrollado mediante Python y Jupyter Notebook.
+[Consultar modelo tridimensional original](https://sketchfab.com/3d-models/detailed-jet-engine-fbx-file-7c5ac97d2cb34bcea893c8148a79aaec)
 
-- Procesamiento y caracterización de datos.
-- Transformación de predictores.
-- Entrenamiento de modelos supervisados.
-- Evaluación experimental.
-- Generación de resultados predictivos.
+La geometría original pertenece a su respectivo autor.
+Las texturas y la integración interactiva fueron desarrolladas
+como parte del proyecto Aero Intelligence.
 
-### Plataforma de visualización
+## Documentación complementaria
 
-Desarrollada mediante Microsoft Power BI y DAX.
+- [Paper académico](../paper/)
+- [Notebook científico](../notebooks/)
+- [Documentación de los datos](../data/)
+- [Descripción general del proyecto](../README.md)
 
-- Visualización de indicadores.
-- Exploración interactiva de resultados.
-- Comparación de modelos.
-- Interpretación de resultados.
-- Representación tridimensional ilustrativa.
+## Alcance
 
-La arquitectura mantiene una separación entre el desarrollo
-científico de los modelos y la presentación de los resultados.
+Demostración académica basada en datos simulados NASA C-MAPSS.
 
----
+Las predicciones, indicadores y visualizaciones constituyen
+herramientas de apoyo al análisis experimental.
 
-## 5. Archivo principal
-
-[Aero_Intelligence.pbix](Aero_Intelligence.pbix)
-
-Para visualizar el informe se requiere
-Microsoft Power BI Desktop.
-
-### Instrucciones de uso
-
-1. Descargar el archivo Aero_Intelligence.pbix.
-2. Abrirlo mediante Microsoft Power BI Desktop.
-3. Navegar por las nueve páginas del informe.
-4. Utilizar los filtros y elementos interactivos disponibles.
-5. Consultar las fichas técnicas del explorador de sensores.
-
----
-
-## 6. Modelo tridimensional
-
-La geometría tridimensional utilizada en el Explorador 3D
-fue obtenida desde la plataforma Sketchfab.
-
-### Créditos del modelo original
-
-| Elemento | Descripción |
-|---|---|
-| Nombre | Detailed Jet Engine FBX File |
-| Autor original | syedabdulmoiz34 |
-| Plataforma | Sketchfab |
-| Formato original | FBX |
-| Licencia indicada | Creative Commons Attribution (CC BY) |
-
-**Fuente original:**
-
-[Detailed Jet Engine FBX File — Sketchfab](https://sketchfab.com/3d-models/detailed-jet-engine-fbx-file-7c5ac97d2cb34bcea893c8148a79aaec)
-
-**Información sobre licencias:**
-
-[Creative Commons](https://creativecommons.org/share-your-work/cclicenses/)
-
-### Adaptaciones desarrolladas
-
-El modelo tridimensional original fue descargado
-sin texturas aplicadas.
-
-El equipo Aero Intelligence realizó las siguientes
-adaptaciones:
-
-- Aplicación de materiales y texturas.
-- Configuración de la apariencia visual del motor.
-- Integración con el informe Power BI.
-- Incorporación al Explorador 3D.
-- Integración visual con la narrativa del proyecto.
-
-La autoría de la geometría tridimensional original
-corresponde a syedabdulmoiz34.
-
-Las adaptaciones visuales y la integración con el
-informe corresponden al equipo Aero Intelligence,
-integrado por Ester Sepúlveda y Gary Huerta.
-
-El modelo se utiliza con fines ilustrativos y educativos.
-No corresponde a una representación certificada de
-un motor aeronáutico específico.
-
----
-
-## 7. Fuente de los datos
-
-El informe utiliza resultados experimentales obtenidos
-a partir del conjunto de datos NASA C-MAPSS.
-
-[NASA C-MAPSS Jet Engine Simulated Data](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data)
-
-La preparación de datos, el entrenamiento de modelos
-y la evaluación predictiva se documentan en el
-notebook científico del proyecto.
-
-[Consultar notebook científico](../notebooks/Aero_Intelligence_MLII.ipynb)
-
----
-
-## 8. Documentación académica
-
-El fundamento metodológico, matemático y experimental
-se encuentra documentado en el paper académico.
-
-[Consultar paper académico](../paper/Ev%20Final%20ML%20II%20Ester%20Sepuelveda-Gary%20Huerta.pdf)
-
----
-
-## 9. Alcance
-
-Demostración académica basada en datos simulados
-NASA C-MAPSS.
-
-El informe no constituye un sistema autónomo de
-decisión de mantenimiento ni una solución certificada
-para su utilización en motores aeronáuticos reales.
-
-La finalidad del proyecto es aplicar los conocimientos
-adquiridos durante Machine Learning II e integrar
-ciencia de datos, aprendizaje automático y visualización
-interactiva.
-
----
+No corresponden a un gemelo digital validado ni a un sistema
+certificado para la toma autónoma de decisiones de mantenimiento.
 
 ## Autores
 
-**Ester Sepúlveda**  
-**Gary Huerta**
+- Ester Sepúlveda.
+- Gary Huerta.
 
-Magíster en Data Science  
-Machine Learning II — 2026
-
----
+**Programa:** Magíster en Data Science  
+**Asignatura:** Machine Learning II  
+**Año:** 2026
 
 **AERO INTELLIGENCE | Versión 1.0**

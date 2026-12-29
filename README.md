@@ -1,4 +1,4 @@
-# AERO INTELLIGENCE
+# # AERO INTELLIGENCE
 
 ## Predicción de vida útil remanente de motores turbofán
 
@@ -13,6 +13,34 @@ automático, mantenimiento predictivo y visualización interactiva.
 **Asignatura:** Machine Learning II  
 **Año:** 2026  
 **Versión:** 1.0
+
+---
+
+## Informe interactivo online
+
+[![Power BI](https://img.shields.io/badge/Power_BI-Ver_informe_interactivo-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiZmVkNDQwYmEtZTc2OC00YmY5LThkNDMtYzc4MDVkYjg4MjVkIiwidCI6IjI2MTU4MDRjLTI4YmYtNDkwYy04YzFiLTAyNzhlMDM3NjZlYyJ9)
+
+El informe se encuentra publicado en Microsoft Power BI Service
+mediante la infraestructura de OperaIQ.
+
+### Funcionalidades
+
+- Acceso público sin autenticación.
+- Nueve páginas interactivas.
+- Comparación de modelos de aprendizaje supervisado.
+- Exploración de 707 motores de prueba.
+- Análisis de errores predictivos.
+- Visualización tridimensional interactiva del motor.
+- Fichas técnicas de sensores.
+- Análisis de importancia de predictores.
+
+Disponible desde computadores, tablets y teléfonos móviles
+mediante un navegador compatible con WebGL.
+
+No requiere instalar Power BI Desktop ni disponer de una
+licencia para visualizar el informe público.
+
+---
 
 ---
 

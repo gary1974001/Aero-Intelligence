@@ -1,4 +1,4 @@
-# # AERO INTELLIGENCE
+# AERO INTELLIGENCE
 
 ## Predicción de vida útil remanente de motores turbofán
 
